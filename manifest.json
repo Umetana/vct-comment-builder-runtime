@@ -1,0 +1,12 @@
+{
+  "latest": "4.1.0",
+  "versions": [
+    "4.1.0"
+  ],
+  "sources": {
+    "4.1.0": [
+      "https://cdn.jsdelivr.net/gh/Umetana/vct-comment-builder-runtime@86e1463db8858ddcab59b6d16f0d93fe252ac56a/versions/4.1.0/runtime.js",
+      "https://umetana.github.io/vct-comment-builder-runtime/versions/4.1.0/runtime.js"
+    ]
+  }
+}
