@@ -1,10 +1,15 @@
 {
-  "latest": "4.2.0",
+  "latest": "4.3.0",
   "versions": [
+    "4.3.0",
     "4.2.0",
     "4.1.0"
   ],
   "sources": {
+    "4.3.0": [
+      "https://cdn.jsdelivr.net/gh/Umetana/vct-comment-builder-runtime@d87e9fc6419a21af53026e5e2e94f287e2db9199/versions/4.3.0/runtime.js",
+      "https://umetana.github.io/vct-comment-builder-runtime/versions/4.3.0/runtime.js"
+    ],
     "4.2.0": [
       "https://cdn.jsdelivr.net/gh/Umetana/vct-comment-builder-runtime@7f61d5f023b42daba682bafa025fb3ad98540669/versions/4.2.0/runtime.js",
       "https://umetana.github.io/vct-comment-builder-runtime/versions/4.2.0/runtime.js"
